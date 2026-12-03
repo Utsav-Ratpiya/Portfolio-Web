@@ -20,6 +20,7 @@
 A modern, premium, and highly interactive personal portfolio website built to showcase:
 
 * Artificial Intelligence projects
+* RAG and LLM-powered applications
 * Machine Learning applications
 * Deep Learning models
 * Computer Vision systems
@@ -90,6 +91,27 @@ Showcases:
 
 # 📂 Featured Projects Included
 
+## 📸 PixelMatch — AI-Powered Smart Photo Search
+
+* InsightFace face embeddings + FAISS vector search
+* Llama 3 (Groq) natural-language photo queries
+* FastAPI backend, React frontend, Vercel + Hugging Face Spaces
+
+## ⚖️ Indian Consumer Court Assistant (RAG)
+
+* Section-aware chunking, ChromaDB + BM25 hybrid retrieval
+* Gemini-generated, citation-validated answers in English, Hindi and Gujarati
+* FastAPI + React, 56 pytest tests
+
+## 🧊 CubeSolve — Rubik's Cube Solver (Computer Vision)
+
+* Photo-based cube recognition (HSV/CIELAB), validation, Kociemba solver
+* React + TypeScript + Three.js 3D solution animation
+
+## 💹 Nifty 100 & Mutual Fund Analytics Platforms (Bluestock Fintech)
+
+* Python ETL, SQLite warehouse, FastAPI REST API, Streamlit and Power BI dashboards
+
 ## 🧠 Person Identification System
 
 * MobileNetV2 CNN model
@@ -142,13 +164,13 @@ https://utsav-ratpiya-portfolio.vercel.app/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/Utsav-Ratpiya/Portfoli-Web.git
+git clone https://github.com/Utsav-Ratpiya/Portfolio-Web.git
 ```
 
 ## Navigate to Project Folder
 
 ```bash
-cd Portfoli-Web
+cd Portfolio-Web
 ```
 
 ## Open in Browser
